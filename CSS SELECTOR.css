@@ -1,0 +1,28 @@
+/* universal Selector = menghapus margin bawaan browser*/
+* {
+    margin: 0;
+    padding :0;
+}
+
+/* elemen Selector*/
+span {
+    font-size: italic;
+}
+
+/* Class Selector*/
+.teks-biru {
+    color:dodgerblue
+}
+
+/* ID Selector*/
+#judul-utama{
+    text-align: center;
+    text-transform: uppercase;
+    color: #333;
+}
+
+/* descendant Selector = memilih p jika di dalam .kontainer*/
+.kontainer {
+    background-color: yellow;
+    font-weight: bold;
+}
